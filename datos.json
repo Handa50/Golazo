@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T01:30:13.252Z",
+  "actualizado": "2026-12-08T17:50:03.777Z",
   "competiciones": {
     "LaLiga": {
       "partidos": {
@@ -96703,7 +96703,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 15680,
+                "name": "Irfan Peljto",
+                "type": "REFEREE",
+                "nationality": "Bosnia and Herzegovina"
+              }
+            ]
           },
           {
             "area": {
@@ -96762,7 +96769,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 57878,
+                "name": "Andrea Colombo",
+                "type": "REFEREE",
+                "nationality": "Italy"
+              }
+            ]
           },
           {
             "area": {
