@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T03:24:43.444Z",
+  "actualizado": "2026-12-09T20:10:55.582Z",
   "competiciones": {
     "LaLiga": {
       "partidos": {
@@ -9890,11 +9890,11 @@
             },
             "id": 564698,
             "utcDate": "2026-12-09T19:00:00Z",
-            "status": "TIMED",
+            "status": "IN_PLAY",
             "matchday": 8,
             "stage": "REGULAR_SEASON",
             "group": null,
-            "lastUpdated": "2026-12-09T00:20:33Z",
+            "lastUpdated": "2026-12-09T20:09:47Z",
             "homeTeam": {
               "id": 87,
               "name": "Rayo Vallecano de Madrid",
@@ -9910,15 +9910,15 @@
               "crest": "https://crests.football-data.org/77.png"
             },
             "score": {
-              "winner": "DRAW",
+              "winner": "AWAY_TEAM",
               "duration": "REGULAR",
               "fullTime": {
                 "home": 0,
-                "away": 0
+                "away": 2
               },
               "halfTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 2
               }
             },
             "odds": {
@@ -23515,6 +23515,25 @@
               {
                 "position": 6,
                 "team": {
+                  "id": 77,
+                  "name": "Athletic Club",
+                  "shortName": "Athletic",
+                  "tla": "ATH",
+                  "crest": "https://crests.football-data.org/77.png"
+                },
+                "playedGames": 15,
+                "form": null,
+                "won": 6,
+                "draw": 5,
+                "lost": 4,
+                "points": 23,
+                "goalsFor": 23,
+                "goalsAgainst": 16,
+                "goalDifference": 7
+              },
+              {
+                "position": 7,
+                "team": {
                   "id": 92,
                   "name": "Real Sociedad de Fútbol",
                   "shortName": "Real Sociedad",
@@ -23532,7 +23551,7 @@
                 "goalDifference": -8
               },
               {
-                "position": 7,
+                "position": 8,
                 "team": {
                   "id": 94,
                   "name": "Villarreal CF",
@@ -23548,25 +23567,6 @@
                 "points": 21,
                 "goalsFor": 24,
                 "goalsAgainst": 20,
-                "goalDifference": 4
-              },
-              {
-                "position": 8,
-                "team": {
-                  "id": 77,
-                  "name": "Athletic Club",
-                  "shortName": "Athletic",
-                  "tla": "ATH",
-                  "crest": "https://crests.football-data.org/77.png"
-                },
-                "playedGames": 14,
-                "form": null,
-                "won": 5,
-                "draw": 5,
-                "lost": 4,
-                "points": 20,
-                "goalsFor": 20,
-                "goalsAgainst": 16,
                 "goalDifference": 4
               },
               {
@@ -23654,15 +23654,15 @@
                   "tla": "RAY",
                   "crest": "https://crests.football-data.org/87.png"
                 },
-                "playedGames": 14,
+                "playedGames": 15,
                 "form": null,
                 "won": 5,
                 "draw": 3,
-                "lost": 6,
+                "lost": 7,
                 "points": 18,
                 "goalsFor": 18,
-                "goalsAgainst": 23,
-                "goalDifference": -5
+                "goalsAgainst": 26,
+                "goalDifference": -8
               },
               {
                 "position": 14,
@@ -47244,7 +47244,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 14,
+          "currentMatchday": 15,
           "winner": null
         },
         "standings": [
@@ -90331,7 +90331,7 @@
           "id": 2522,
           "startDate": "2026-08-28",
           "endDate": "2027-05-22",
-          "currentMatchday": 12,
+          "currentMatchday": 13,
           "winner": null
         },
         "standings": [
@@ -90696,7 +90696,7 @@
           "count": 144,
           "first": "2026-09-08",
           "last": "2027-01-27",
-          "played": 99
+          "played": 101
         },
         "competition": {
           "id": 2001,
@@ -97263,11 +97263,11 @@
             },
             "id": 575422,
             "utcDate": "2026-12-09T17:45:00Z",
-            "status": "TIMED",
+            "status": "FINISHED",
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-09T01:32:00Z",
+            "lastUpdated": "2026-12-09T19:46:50Z",
             "homeTeam": {
               "id": 90,
               "name": "Real Betis Balompié",
@@ -97283,21 +97283,28 @@
               "crest": "https://crests.football-data.org/7397.png"
             },
             "score": {
-              "winner": null,
+              "winner": "DRAW",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 0
               },
               "halfTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 0
               }
             },
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 43918,
+                "name": "François Letexier",
+                "type": "REFEREE",
+                "nationality": "France"
+              }
+            ]
           },
           {
             "area": {
@@ -97322,11 +97329,11 @@
             },
             "id": 575423,
             "utcDate": "2026-12-09T17:45:00Z",
-            "status": "TIMED",
+            "status": "FINISHED",
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-09T01:32:00Z",
+            "lastUpdated": "2026-12-09T19:40:27Z",
             "homeTeam": {
               "id": 7509,
               "name": "ŠK Slovan Bratislava",
@@ -97342,21 +97349,28 @@
               "crest": "https://crests.football-data.org/1887.png"
             },
             "score": {
-              "winner": null,
+              "winner": "AWAY_TEAM",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 3
               },
               "halfTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 1
               }
             },
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 43943,
+                "name": "Tobias Stieler",
+                "type": "REFEREE",
+                "nationality": "Germany"
+              }
+            ]
           },
           {
             "area": {
@@ -97381,11 +97395,11 @@
             },
             "id": 575280,
             "utcDate": "2026-12-09T20:00:00Z",
-            "status": "TIMED",
+            "status": "IN_PLAY",
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-09T01:32:00Z",
+            "lastUpdated": "2026-12-09T20:09:47Z",
             "homeTeam": {
               "id": 57,
               "name": "Arsenal FC",
@@ -97401,11 +97415,11 @@
               "crest": "https://crests.football-data.org/86.png"
             },
             "score": {
-              "winner": null,
+              "winner": "AWAY_TEAM",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 1
               },
               "halfTime": {
                 "home": null,
@@ -97415,7 +97429,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 15824,
+                "name": "Sven Jablonski",
+                "type": "REFEREE",
+                "nationality": "Germany"
+              }
+            ]
           },
           {
             "area": {
@@ -97440,11 +97461,11 @@
             },
             "id": 575286,
             "utcDate": "2026-12-09T20:00:00Z",
-            "status": "TIMED",
+            "status": "IN_PLAY",
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-09T01:32:00Z",
+            "lastUpdated": "2026-12-09T20:09:46Z",
             "homeTeam": {
               "id": 4,
               "name": "Borussia Dortmund",
@@ -97460,11 +97481,11 @@
               "crest": "https://crests.football-data.org/108.png"
             },
             "score": {
-              "winner": null,
+              "winner": "DRAW",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 0
               },
               "halfTime": {
                 "home": null,
@@ -97474,7 +97495,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 11605,
+                "name": "Michael Oliver",
+                "type": "REFEREE",
+                "nationality": "England"
+              }
+            ]
           },
           {
             "area": {
@@ -97499,11 +97527,11 @@
             },
             "id": 575290,
             "utcDate": "2026-12-09T20:00:00Z",
-            "status": "TIMED",
+            "status": "IN_PLAY",
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-09T01:32:00Z",
+            "lastUpdated": "2026-12-09T20:09:47Z",
             "homeTeam": {
               "id": 674,
               "name": "PSV",
@@ -97519,11 +97547,11 @@
               "crest": "https://crests.football-data.org/78.png"
             },
             "score": {
-              "winner": null,
+              "winner": "DRAW",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 0
               },
               "halfTime": {
                 "home": null,
@@ -97533,7 +97561,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 214424,
+                "name": "Halil Meler",
+                "type": "REFEREE",
+                "nationality": "Turkey"
+              }
+            ]
           },
           {
             "area": {
@@ -97558,11 +97593,11 @@
             },
             "id": 575295,
             "utcDate": "2026-12-09T20:00:00Z",
-            "status": "TIMED",
+            "status": "IN_PLAY",
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-09T01:32:00Z",
+            "lastUpdated": "2026-12-09T20:09:47Z",
             "homeTeam": {
               "id": 64,
               "name": "Liverpool FC",
@@ -97578,11 +97613,11 @@
               "crest": "https://crests.football-data.org/503.png"
             },
             "score": {
-              "winner": null,
+              "winner": "DRAW",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 0
               },
               "halfTime": {
                 "home": null,
@@ -97592,7 +97627,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 43858,
+                "name": "Serdar Gözübüyük",
+                "type": "REFEREE",
+                "nationality": "Netherlands"
+              }
+            ]
           },
           {
             "area": {
@@ -97617,11 +97659,11 @@
             },
             "id": 575315,
             "utcDate": "2026-12-09T20:00:00Z",
-            "status": "TIMED",
+            "status": "IN_PLAY",
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-09T01:32:00Z",
+            "lastUpdated": "2026-12-09T20:09:47Z",
             "homeTeam": {
               "id": 546,
               "name": "Racing Club de Lens",
@@ -97637,11 +97679,11 @@
               "crest": "https://crests.football-data.org/5721.png"
             },
             "score": {
-              "winner": null,
+              "winner": "DRAW",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 0
               },
               "halfTime": {
                 "home": null,
@@ -97651,7 +97693,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 43899,
+                "name": "Danny Makkelie",
+                "type": "REFEREE",
+                "nationality": "Netherlands"
+              }
+            ]
           },
           {
             "area": {
@@ -97676,11 +97725,11 @@
             },
             "id": 575317,
             "utcDate": "2026-12-09T20:00:00Z",
-            "status": "TIMED",
+            "status": "IN_PLAY",
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-09T01:32:00Z",
+            "lastUpdated": "2026-12-09T20:09:14Z",
             "homeTeam": {
               "id": 2016,
               "name": "LASK Linz",
@@ -97696,11 +97745,11 @@
               "crest": "https://crests.football-data.org/613.png"
             },
             "score": {
-              "winner": null,
+              "winner": "DRAW",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 0
               },
               "halfTime": {
                 "home": null,
@@ -97710,7 +97759,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 38806,
+                "name": "João Pinheiro",
+                "type": "REFEREE",
+                "nationality": "Portugal"
+              }
+            ]
           },
           {
             "area": {
@@ -97735,11 +97791,11 @@
             },
             "id": 575322,
             "utcDate": "2026-12-09T20:00:00Z",
-            "status": "TIMED",
+            "status": "IN_PLAY",
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-09T01:32:00Z",
+            "lastUpdated": "2026-12-09T20:09:15Z",
             "homeTeam": {
               "id": 10,
               "name": "VfB Stuttgart",
@@ -97755,11 +97811,11 @@
               "crest": "https://crests.football-data.org/521.png"
             },
             "score": {
-              "winner": null,
+              "winner": "AWAY_TEAM",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 1
               },
               "halfTime": {
                 "home": null,
@@ -97769,7 +97825,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 43952,
+                "name": "Donatas Rumšas",
+                "type": "REFEREE",
+                "nationality": "Lithuania"
+              }
+            ]
           },
           {
             "area": {
