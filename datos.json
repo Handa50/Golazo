@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T08:58:36.966Z",
+  "actualizado": "2026-12-12T05:23:46.231Z",
   "competiciones": {
     "LaLiga": {
       "partidos": {
@@ -9990,7 +9990,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 214122,
+                "name": "Jon González Esteban",
+                "type": "REFEREE",
+                "nationality": "Spain"
+              }
+            ]
           },
           {
             "area": {
@@ -23502,12 +23509,12 @@
                   "tla": "SEV",
                   "crest": "https://crests.football-data.org/559.png"
                 },
-                "playedGames": 15,
+                "playedGames": 16,
                 "form": null,
                 "won": 7,
-                "draw": 4,
+                "draw": 5,
                 "lost": 4,
-                "points": 25,
+                "points": 26,
                 "goalsFor": 28,
                 "goalsAgainst": 23,
                 "goalDifference": 5
@@ -23768,12 +23775,12 @@
                   "tla": "ELC",
                   "crest": "https://crests.football-data.org/285.png"
                 },
-                "playedGames": 15,
+                "playedGames": 16,
                 "form": null,
                 "won": 2,
-                "draw": 5,
+                "draw": 6,
                 "lost": 8,
-                "points": 11,
+                "points": 12,
                 "goalsFor": 17,
                 "goalsAgainst": 26,
                 "goalDifference": -9
@@ -56947,7 +56954,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 160813,
+                "name": "Andrea Calzavara",
+                "type": "REFEREE",
+                "nationality": "Italy"
+              }
+            ]
           },
           {
             "area": {
@@ -71186,15 +71200,15 @@
                   "tla": "FRO",
                   "crest": "https://crests.football-data.org/470.png"
                 },
-                "playedGames": 14,
+                "playedGames": 15,
                 "form": null,
-                "won": 7,
+                "won": 8,
                 "draw": 3,
                 "lost": 4,
-                "points": 24,
-                "goalsFor": 32,
-                "goalsAgainst": 24,
-                "goalDifference": 8
+                "points": 27,
+                "goalsFor": 35,
+                "goalsAgainst": 26,
+                "goalDifference": 9
               },
               {
                 "position": 7,
@@ -71433,15 +71447,15 @@
                   "tla": "UDI",
                   "crest": "https://crests.football-data.org/115.png"
                 },
-                "playedGames": 14,
+                "playedGames": 15,
                 "form": null,
                 "won": 2,
                 "draw": 3,
-                "lost": 9,
+                "lost": 10,
                 "points": 9,
-                "goalsFor": 14,
-                "goalsAgainst": 30,
-                "goalDifference": -16
+                "goalsFor": 16,
+                "goalsAgainst": 33,
+                "goalDifference": -17
               },
               {
                 "position": 20,
@@ -78683,7 +78697,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 65990,
+                "name": "Richard Hempel",
+                "type": "REFEREE",
+                "nationality": "Germany"
+              }
+            ]
           },
           {
             "area": {
@@ -90539,15 +90560,15 @@
                   "tla": "HSV",
                   "crest": "https://crests.football-data.org/7.png"
                 },
-                "playedGames": 12,
+                "playedGames": 13,
                 "form": null,
                 "won": 5,
                 "draw": 1,
-                "lost": 6,
+                "lost": 7,
                 "points": 16,
-                "goalsFor": 12,
-                "goalsAgainst": 25,
-                "goalDifference": -13
+                "goalsFor": 13,
+                "goalsAgainst": 28,
+                "goalDifference": -15
               },
               {
                 "position": 12,
@@ -90634,15 +90655,15 @@
                   "tla": "S04",
                   "crest": "https://crests.football-data.org/6.png"
                 },
-                "playedGames": 12,
+                "playedGames": 13,
                 "form": null,
-                "won": 1,
+                "won": 2,
                 "draw": 4,
                 "lost": 7,
-                "points": 7,
-                "goalsFor": 6,
-                "goalsAgainst": 20,
-                "goalDifference": -14
+                "points": 10,
+                "goalsFor": 9,
+                "goalsAgainst": 21,
+                "goalDifference": -12
               },
               {
                 "position": 17,
