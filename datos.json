@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T11:46:15.328Z",
+  "actualizado": "2026-12-20T16:58:44.413Z",
   "competiciones": {
     "LaLiga": {
       "partidos": {
@@ -10,7 +10,7 @@
           "count": 380,
           "first": "2026-08-15",
           "last": "2027-05-30",
-          "played": 166
+          "played": 167
         },
         "competition": {
           "id": 2014,
@@ -10880,11 +10880,11 @@
             },
             "id": 564795,
             "utcDate": "2026-12-20T13:00:00Z",
-            "status": "TIMED",
+            "status": "FINISHED",
             "matchday": 17,
             "stage": "REGULAR_SEASON",
             "group": null,
-            "lastUpdated": "2026-12-20T00:20:30Z",
+            "lastUpdated": "2026-12-20T15:02:12Z",
             "homeTeam": {
               "id": 87,
               "name": "Rayo Vallecano de Madrid",
@@ -10900,15 +10900,15 @@
               "crest": "https://crests.football-data.org/84.png"
             },
             "score": {
-              "winner": null,
+              "winner": "HOME_TEAM",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 2
               },
               "halfTime": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
               }
             },
             "odds": {
@@ -10946,11 +10946,11 @@
             },
             "id": 564794,
             "utcDate": "2026-12-20T15:15:00Z",
-            "status": "TIMED",
+            "status": "IN_PLAY",
             "matchday": 17,
             "stage": "REGULAR_SEASON",
             "group": null,
-            "lastUpdated": "2026-12-20T00:20:30Z",
+            "lastUpdated": "2026-12-20T16:57:56Z",
             "homeTeam": {
               "id": 558,
               "name": "RC Celta de Vigo",
@@ -10966,21 +10966,28 @@
               "crest": "https://crests.football-data.org/78.png"
             },
             "score": {
-              "winner": null,
+              "winner": "AWAY_TEAM",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 1
               },
               "halfTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 1
               }
             },
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 206203,
+                "name": "Juan Martínez Munuera",
+                "type": "REFEREE",
+                "nationality": "Spain"
+              }
+            ]
           },
           {
             "area": {
@@ -11039,7 +11046,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 206223,
+                "name": "José Munuera Montero",
+                "type": "REFEREE",
+                "nationality": "Spain"
+              }
+            ]
           },
           {
             "area": {
@@ -11098,7 +11112,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 207080,
+                "name": "José Sánchez Martínez",
+                "type": "REFEREE",
+                "nationality": "Spain"
+              }
+            ]
           },
           {
             "area": {
@@ -23569,15 +23590,15 @@
                   "tla": "ATL",
                   "crest": "https://crests.football-data.org/78.png"
                 },
-                "playedGames": 17,
+                "playedGames": 18,
                 "form": null,
-                "won": 11,
+                "won": 12,
                 "draw": 2,
                 "lost": 4,
-                "points": 35,
-                "goalsFor": 37,
+                "points": 38,
+                "goalsFor": 38,
                 "goalsAgainst": 22,
-                "goalDifference": 15
+                "goalDifference": 16
               },
               {
                 "position": 4,
@@ -23715,6 +23736,25 @@
               {
                 "position": 11,
                 "team": {
+                  "id": 87,
+                  "name": "Rayo Vallecano de Madrid",
+                  "shortName": "Rayo Vallecano",
+                  "tla": "RAY",
+                  "crest": "https://crests.football-data.org/87.png"
+                },
+                "playedGames": 17,
+                "form": null,
+                "won": 6,
+                "draw": 3,
+                "lost": 8,
+                "points": 21,
+                "goalsFor": 21,
+                "goalsAgainst": 32,
+                "goalDifference": -11
+              },
+              {
+                "position": 12,
+                "team": {
                   "id": 5335,
                   "name": "Real Racing Club de Santander",
                   "shortName": "Santander",
@@ -23732,7 +23772,7 @@
                 "goalDifference": -15
               },
               {
-                "position": 12,
+                "position": 13,
                 "team": {
                   "id": 560,
                   "name": "RC Deportivo La Coruña",
@@ -23751,7 +23791,7 @@
                 "goalDifference": -4
               },
               {
-                "position": 13,
+                "position": 14,
                 "team": {
                   "id": 79,
                   "name": "CA Osasuna",
@@ -23768,25 +23808,6 @@
                 "goalsFor": 17,
                 "goalsAgainst": 32,
                 "goalDifference": -15
-              },
-              {
-                "position": 14,
-                "team": {
-                  "id": 87,
-                  "name": "Rayo Vallecano de Madrid",
-                  "shortName": "Rayo Vallecano",
-                  "tla": "RAY",
-                  "crest": "https://crests.football-data.org/87.png"
-                },
-                "playedGames": 16,
-                "form": null,
-                "won": 5,
-                "draw": 3,
-                "lost": 8,
-                "points": 18,
-                "goalsFor": 18,
-                "goalsAgainst": 30,
-                "goalDifference": -12
               },
               {
                 "position": 15,
@@ -23816,15 +23837,15 @@
                   "tla": "CEL",
                   "crest": "https://crests.football-data.org/558.png"
                 },
-                "playedGames": 16,
+                "playedGames": 17,
                 "form": null,
                 "won": 2,
                 "draw": 8,
-                "lost": 6,
+                "lost": 7,
                 "points": 14,
                 "goalsFor": 14,
-                "goalsAgainst": 19,
-                "goalDifference": -5
+                "goalsAgainst": 20,
+                "goalDifference": -6
               },
               {
                 "position": 17,
@@ -23892,15 +23913,15 @@
                   "tla": "MAL",
                   "crest": "https://crests.football-data.org/84.png"
                 },
-                "playedGames": 16,
+                "playedGames": 17,
                 "form": null,
                 "won": 0,
                 "draw": 5,
-                "lost": 11,
+                "lost": 12,
                 "points": 5,
-                "goalsFor": 13,
-                "goalsAgainst": 40,
-                "goalDifference": -27
+                "goalsFor": 15,
+                "goalsAgainst": 43,
+                "goalDifference": -28
               }
             ]
           }
@@ -23916,7 +23937,7 @@
           "count": 380,
           "first": "2026-08-21",
           "last": "2027-05-30",
-          "played": 155
+          "played": 158
         },
         "competition": {
           "id": 2021,
@@ -34179,11 +34200,11 @@
             },
             "id": 560693,
             "utcDate": "2026-12-20T14:00:00Z",
-            "status": "TIMED",
+            "status": "FINISHED",
             "matchday": 16,
             "stage": "REGULAR_SEASON",
             "group": null,
-            "lastUpdated": "2026-12-20T01:32:00Z",
+            "lastUpdated": "2026-12-20T15:59:48Z",
             "homeTeam": {
               "id": 397,
               "name": "Brighton & Hove Albion FC",
@@ -34199,21 +34220,28 @@
               "crest": "https://crests.football-data.org/349.png"
             },
             "score": {
-              "winner": null,
+              "winner": "HOME_TEAM",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 4,
+                "away": 0
               },
               "halfTime": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
               }
             },
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 58025,
+                "name": "Adam Herczeg",
+                "type": "REFEREE",
+                "nationality": "England"
+              }
+            ]
           },
           {
             "area": {
@@ -34238,11 +34266,11 @@
             },
             "id": 560694,
             "utcDate": "2026-12-20T14:00:00Z",
-            "status": "TIMED",
+            "status": "FINISHED",
             "matchday": 16,
             "stage": "REGULAR_SEASON",
             "group": null,
-            "lastUpdated": "2026-12-20T01:32:00Z",
+            "lastUpdated": "2026-12-20T16:05:08Z",
             "homeTeam": {
               "id": 351,
               "name": "Nottingham Forest FC",
@@ -34258,21 +34286,28 @@
               "crest": "https://crests.football-data.org/62.png"
             },
             "score": {
-              "winner": null,
+              "winner": "HOME_TEAM",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 1
               },
               "halfTime": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
               }
             },
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 213813,
+                "name": "Sam Barrott",
+                "type": "REFEREE",
+                "nationality": "England"
+              }
+            ]
           },
           {
             "area": {
@@ -34297,11 +34332,11 @@
             },
             "id": 560697,
             "utcDate": "2026-12-20T14:00:00Z",
-            "status": "TIMED",
+            "status": "FINISHED",
             "matchday": 16,
             "stage": "REGULAR_SEASON",
             "group": null,
-            "lastUpdated": "2026-12-20T00:20:30Z",
+            "lastUpdated": "2026-12-20T16:03:00Z",
             "homeTeam": {
               "id": 71,
               "name": "Sunderland AFC",
@@ -34317,21 +34352,28 @@
               "crest": "https://crests.football-data.org/354.png"
             },
             "score": {
-              "winner": null,
+              "winner": "DRAW",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 2
               },
               "halfTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 2
               }
             },
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 11423,
+                "name": "Andy Madley",
+                "type": "REFEREE",
+                "nationality": "England"
+              }
+            ]
           },
           {
             "area": {
@@ -34356,11 +34398,11 @@
             },
             "id": 560699,
             "utcDate": "2026-12-20T16:30:00Z",
-            "status": "TIMED",
+            "status": "IN_PLAY",
             "matchday": 16,
             "stage": "REGULAR_SEASON",
             "group": null,
-            "lastUpdated": "2026-12-20T00:20:30Z",
+            "lastUpdated": "2026-12-20T16:57:56Z",
             "homeTeam": {
               "id": 57,
               "name": "Arsenal FC",
@@ -34376,11 +34418,11 @@
               "crest": "https://crests.football-data.org/66.png"
             },
             "score": {
-              "winner": null,
+              "winner": "HOME_TEAM",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
               },
               "halfTime": {
                 "home": null,
@@ -34390,7 +34432,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 23568,
+                "name": "Jarred Gillett",
+                "type": "REFEREE",
+                "nationality": "Australia"
+              }
+            ]
           },
           {
             "area": {
@@ -47472,15 +47521,15 @@
                   "tla": "ARS",
                   "crest": "https://crests.football-data.org/57.png"
                 },
-                "playedGames": 15,
+                "playedGames": 16,
                 "form": null,
-                "won": 10,
+                "won": 11,
                 "draw": 4,
                 "lost": 1,
-                "points": 34,
-                "goalsFor": 25,
+                "points": 37,
+                "goalsFor": 26,
                 "goalsAgainst": 12,
-                "goalDifference": 13
+                "goalDifference": 14
               },
               {
                 "position": 2,
@@ -47504,6 +47553,25 @@
               {
                 "position": 3,
                 "team": {
+                  "id": 397,
+                  "name": "Brighton & Hove Albion FC",
+                  "shortName": "Brighton Hove",
+                  "tla": "BHA",
+                  "crest": "https://crests.football-data.org/397.png"
+                },
+                "playedGames": 16,
+                "form": null,
+                "won": 9,
+                "draw": 3,
+                "lost": 4,
+                "points": 30,
+                "goalsFor": 32,
+                "goalsAgainst": 11,
+                "goalDifference": 21
+              },
+              {
+                "position": 4,
+                "team": {
                   "id": 64,
                   "name": "Liverpool FC",
                   "shortName": "Liverpool",
@@ -47519,25 +47587,6 @@
                 "goalsFor": 23,
                 "goalsAgainst": 16,
                 "goalDifference": 7
-              },
-              {
-                "position": 4,
-                "team": {
-                  "id": 397,
-                  "name": "Brighton & Hove Albion FC",
-                  "shortName": "Brighton Hove",
-                  "tla": "BHA",
-                  "crest": "https://crests.football-data.org/397.png"
-                },
-                "playedGames": 15,
-                "form": null,
-                "won": 8,
-                "draw": 3,
-                "lost": 4,
-                "points": 27,
-                "goalsFor": 28,
-                "goalsAgainst": 11,
-                "goalDifference": 17
               },
               {
                 "position": 5,
@@ -47694,17 +47743,17 @@
               {
                 "position": 13,
                 "team": {
-                  "id": 62,
-                  "name": "Everton FC",
-                  "shortName": "Everton",
-                  "tla": "EVE",
-                  "crest": "https://crests.football-data.org/62.png"
+                  "id": 351,
+                  "name": "Nottingham Forest FC",
+                  "shortName": "Nottingham",
+                  "tla": "NOT",
+                  "crest": "https://crests.football-data.org/351.png"
                 },
-                "playedGames": 15,
+                "playedGames": 16,
                 "form": null,
                 "won": 4,
                 "draw": 6,
-                "lost": 5,
+                "lost": 6,
                 "points": 18,
                 "goalsFor": 17,
                 "goalsAgainst": 21,
@@ -47712,6 +47761,25 @@
               },
               {
                 "position": 14,
+                "team": {
+                  "id": 62,
+                  "name": "Everton FC",
+                  "shortName": "Everton",
+                  "tla": "EVE",
+                  "crest": "https://crests.football-data.org/62.png"
+                },
+                "playedGames": 16,
+                "form": null,
+                "won": 4,
+                "draw": 6,
+                "lost": 6,
+                "points": 18,
+                "goalsFor": 18,
+                "goalsAgainst": 23,
+                "goalDifference": -5
+              },
+              {
+                "position": 15,
                 "team": {
                   "id": 1076,
                   "name": "Coventry City FC",
@@ -47730,26 +47798,26 @@
                 "goalDifference": -17
               },
               {
-                "position": 15,
+                "position": 16,
                 "team": {
-                  "id": 351,
-                  "name": "Nottingham Forest FC",
-                  "shortName": "Nottingham",
-                  "tla": "NOT",
-                  "crest": "https://crests.football-data.org/351.png"
+                  "id": 71,
+                  "name": "Sunderland AFC",
+                  "shortName": "Sunderland",
+                  "tla": "SUN",
+                  "crest": "https://crests.football-data.org/71.png"
                 },
-                "playedGames": 15,
+                "playedGames": 16,
                 "form": null,
                 "won": 3,
-                "draw": 6,
-                "lost": 6,
-                "points": 15,
-                "goalsFor": 15,
-                "goalsAgainst": 20,
-                "goalDifference": -5
+                "draw": 5,
+                "lost": 8,
+                "points": 14,
+                "goalsFor": 14,
+                "goalsAgainst": 25,
+                "goalDifference": -11
               },
               {
-                "position": 16,
+                "position": 17,
                 "team": {
                   "id": 63,
                   "name": "Fulham FC",
@@ -47768,64 +47836,7 @@
                 "goalDifference": -8
               },
               {
-                "position": 17,
-                "team": {
-                  "id": 71,
-                  "name": "Sunderland AFC",
-                  "shortName": "Sunderland",
-                  "tla": "SUN",
-                  "crest": "https://crests.football-data.org/71.png"
-                },
-                "playedGames": 15,
-                "form": null,
-                "won": 3,
-                "draw": 4,
-                "lost": 8,
-                "points": 13,
-                "goalsFor": 12,
-                "goalsAgainst": 23,
-                "goalDifference": -11
-              },
-              {
                 "position": 18,
-                "team": {
-                  "id": 349,
-                  "name": "Ipswich Town FC",
-                  "shortName": "Ipswich Town",
-                  "tla": "IPS",
-                  "crest": "https://crests.football-data.org/349.png"
-                },
-                "playedGames": 15,
-                "form": null,
-                "won": 3,
-                "draw": 3,
-                "lost": 9,
-                "points": 12,
-                "goalsFor": 18,
-                "goalsAgainst": 31,
-                "goalDifference": -13
-              },
-              {
-                "position": 19,
-                "team": {
-                  "id": 66,
-                  "name": "Manchester United FC",
-                  "shortName": "Man United",
-                  "tla": "MUN",
-                  "crest": "https://crests.football-data.org/66.png"
-                },
-                "playedGames": 15,
-                "form": null,
-                "won": 2,
-                "draw": 5,
-                "lost": 8,
-                "points": 11,
-                "goalsFor": 19,
-                "goalsAgainst": 32,
-                "goalDifference": -13
-              },
-              {
-                "position": 20,
                 "team": {
                   "id": 354,
                   "name": "Crystal Palace FC",
@@ -47833,15 +47844,53 @@
                   "tla": "CRY",
                   "crest": "https://crests.football-data.org/354.png"
                 },
-                "playedGames": 15,
+                "playedGames": 16,
                 "form": null,
                 "won": 3,
-                "draw": 2,
+                "draw": 3,
                 "lost": 10,
-                "points": 11,
-                "goalsFor": 20,
-                "goalsAgainst": 36,
+                "points": 12,
+                "goalsFor": 22,
+                "goalsAgainst": 38,
                 "goalDifference": -16
+              },
+              {
+                "position": 19,
+                "team": {
+                  "id": 349,
+                  "name": "Ipswich Town FC",
+                  "shortName": "Ipswich Town",
+                  "tla": "IPS",
+                  "crest": "https://crests.football-data.org/349.png"
+                },
+                "playedGames": 16,
+                "form": null,
+                "won": 3,
+                "draw": 3,
+                "lost": 10,
+                "points": 12,
+                "goalsFor": 18,
+                "goalsAgainst": 35,
+                "goalDifference": -17
+              },
+              {
+                "position": 20,
+                "team": {
+                  "id": 66,
+                  "name": "Manchester United FC",
+                  "shortName": "Man United",
+                  "tla": "MUN",
+                  "crest": "https://crests.football-data.org/66.png"
+                },
+                "playedGames": 16,
+                "form": null,
+                "won": 2,
+                "draw": 5,
+                "lost": 9,
+                "points": 11,
+                "goalsFor": 19,
+                "goalsAgainst": 33,
+                "goalDifference": -14
               }
             ]
           }
@@ -47857,7 +47906,7 @@
           "count": 380,
           "first": "2026-08-22",
           "last": "2027-05-30",
-          "played": 155
+          "played": 158
         },
         "competition": {
           "id": 2019,
@@ -58113,11 +58162,11 @@
             },
             "id": 558484,
             "utcDate": "2026-12-20T11:30:00Z",
-            "status": "IN_PLAY",
+            "status": "FINISHED",
             "matchday": 16,
             "stage": "REGULAR_SEASON",
             "group": null,
-            "lastUpdated": "2026-12-20T11:45:24Z",
+            "lastUpdated": "2026-12-20T13:34:12Z",
             "homeTeam": {
               "id": 99,
               "name": "ACF Fiorentina",
@@ -58133,15 +58182,15 @@
               "crest": "https://crests.football-data.org/103.png"
             },
             "score": {
-              "winner": "DRAW",
+              "winner": "AWAY_TEAM",
               "duration": "REGULAR",
               "fullTime": {
-                "home": 0,
-                "away": 0
+                "home": 1,
+                "away": 3
               },
               "halfTime": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
               }
             },
             "odds": {
@@ -58179,11 +58228,11 @@
             },
             "id": 558487,
             "utcDate": "2026-12-20T14:00:00Z",
-            "status": "TIMED",
+            "status": "FINISHED",
             "matchday": 16,
             "stage": "REGULAR_SEASON",
             "group": null,
-            "lastUpdated": "2026-12-20T00:20:30Z",
+            "lastUpdated": "2026-12-20T16:10:16Z",
             "homeTeam": {
               "id": 586,
               "name": "Torino FC",
@@ -58199,21 +58248,28 @@
               "crest": "https://crests.football-data.org/104.png"
             },
             "score": {
-              "winner": null,
+              "winner": "HOME_TEAM",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
               },
               "halfTime": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
               }
             },
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 145272,
+                "name": "Davide Di Marco",
+                "type": "REFEREE",
+                "nationality": "Italy"
+              }
+            ]
           },
           {
             "area": {
@@ -58238,11 +58294,11 @@
             },
             "id": 558488,
             "utcDate": "2026-12-20T14:00:00Z",
-            "status": "TIMED",
+            "status": "FINISHED",
             "matchday": 16,
             "stage": "REGULAR_SEASON",
             "group": null,
-            "lastUpdated": "2026-12-20T01:32:00Z",
+            "lastUpdated": "2026-12-20T15:59:48Z",
             "homeTeam": {
               "id": 454,
               "name": "Venezia FC",
@@ -58258,21 +58314,28 @@
               "crest": "https://crests.football-data.org/5911.png"
             },
             "score": {
-              "winner": null,
+              "winner": "AWAY_TEAM",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 2
               },
               "halfTime": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
               }
             },
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 10985,
+                "name": "Michael Fabbri",
+                "type": "REFEREE",
+                "nationality": "Italy"
+              }
+            ]
           },
           {
             "area": {
@@ -58331,7 +58394,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 11065,
+                "name": "Daniele Doveri",
+                "type": "REFEREE",
+                "nationality": "Italy"
+              }
+            ]
           },
           {
             "area": {
@@ -71548,13 +71618,13 @@
                 },
                 "playedGames": 16,
                 "form": null,
-                "won": 6,
-                "draw": 5,
+                "won": 7,
+                "draw": 4,
                 "lost": 5,
-                "points": 23,
-                "goalsFor": 19,
-                "goalsAgainst": 17,
-                "goalDifference": 2
+                "points": 25,
+                "goalsFor": 22,
+                "goalsAgainst": 18,
+                "goalDifference": 4
               },
               {
                 "position": 9,
@@ -71597,6 +71667,44 @@
               {
                 "position": 11,
                 "team": {
+                  "id": 586,
+                  "name": "Torino FC",
+                  "shortName": "Torino",
+                  "tla": "TOR",
+                  "crest": "https://crests.football-data.org/586.png"
+                },
+                "playedGames": 16,
+                "form": null,
+                "won": 5,
+                "draw": 4,
+                "lost": 7,
+                "points": 19,
+                "goalsFor": 22,
+                "goalsAgainst": 25,
+                "goalDifference": -3
+              },
+              {
+                "position": 12,
+                "team": {
+                  "id": 5911,
+                  "name": "AC Monza",
+                  "shortName": "Monza",
+                  "tla": "MON",
+                  "crest": "https://crests.football-data.org/5911.png"
+                },
+                "playedGames": 16,
+                "form": null,
+                "won": 6,
+                "draw": 1,
+                "lost": 9,
+                "points": 19,
+                "goalsFor": 26,
+                "goalsAgainst": 31,
+                "goalDifference": -5
+              },
+              {
+                "position": 13,
+                "team": {
                   "id": 107,
                   "name": "Genoa CFC",
                   "shortName": "Genoa",
@@ -71614,7 +71722,7 @@
                 "goalDifference": -10
               },
               {
-                "position": 12,
+                "position": 14,
                 "team": {
                   "id": 104,
                   "name": "Cagliari Calcio",
@@ -71622,53 +71730,15 @@
                   "tla": "CAG",
                   "crest": "https://crests.football-data.org/104.png"
                 },
-                "playedGames": 15,
+                "playedGames": 16,
                 "form": null,
                 "won": 5,
                 "draw": 2,
-                "lost": 8,
+                "lost": 9,
                 "points": 17,
                 "goalsFor": 11,
-                "goalsAgainst": 21,
-                "goalDifference": -10
-              },
-              {
-                "position": 13,
-                "team": {
-                  "id": 586,
-                  "name": "Torino FC",
-                  "shortName": "Torino",
-                  "tla": "TOR",
-                  "crest": "https://crests.football-data.org/586.png"
-                },
-                "playedGames": 15,
-                "form": null,
-                "won": 4,
-                "draw": 4,
-                "lost": 7,
-                "points": 16,
-                "goalsFor": 21,
-                "goalsAgainst": 25,
-                "goalDifference": -4
-              },
-              {
-                "position": 14,
-                "team": {
-                  "id": 5911,
-                  "name": "AC Monza",
-                  "shortName": "Monza",
-                  "tla": "MON",
-                  "crest": "https://crests.football-data.org/5911.png"
-                },
-                "playedGames": 15,
-                "form": null,
-                "won": 5,
-                "draw": 1,
-                "lost": 9,
-                "points": 16,
-                "goalsFor": 24,
-                "goalsAgainst": 30,
-                "goalDifference": -6
+                "goalsAgainst": 22,
+                "goalDifference": -11
               },
               {
                 "position": 15,
@@ -71692,25 +71762,6 @@
               {
                 "position": 16,
                 "team": {
-                  "id": 99,
-                  "name": "ACF Fiorentina",
-                  "shortName": "Fiorentina",
-                  "tla": "FIO",
-                  "crest": "https://crests.football-data.org/99.png"
-                },
-                "playedGames": 16,
-                "form": null,
-                "won": 3,
-                "draw": 4,
-                "lost": 9,
-                "points": 13,
-                "goalsFor": 20,
-                "goalsAgainst": 31,
-                "goalDifference": -11
-              },
-              {
-                "position": 17,
-                "team": {
                   "id": 5890,
                   "name": "US Lecce",
                   "shortName": "Lecce",
@@ -71728,6 +71779,25 @@
                 "goalDifference": -18
               },
               {
+                "position": 17,
+                "team": {
+                  "id": 99,
+                  "name": "ACF Fiorentina",
+                  "shortName": "Fiorentina",
+                  "tla": "FIO",
+                  "crest": "https://crests.football-data.org/99.png"
+                },
+                "playedGames": 16,
+                "form": null,
+                "won": 3,
+                "draw": 3,
+                "lost": 10,
+                "points": 12,
+                "goalsFor": 21,
+                "goalsAgainst": 34,
+                "goalDifference": -13
+              },
+              {
                 "position": 18,
                 "team": {
                   "id": 454,
@@ -71736,15 +71806,15 @@
                   "tla": "VEN",
                   "crest": "https://crests.football-data.org/454.png"
                 },
-                "playedGames": 15,
+                "playedGames": 16,
                 "form": null,
                 "won": 3,
                 "draw": 2,
-                "lost": 10,
+                "lost": 11,
                 "points": 11,
-                "goalsFor": 10,
-                "goalsAgainst": 26,
-                "goalDifference": -16
+                "goalsFor": 11,
+                "goalsAgainst": 28,
+                "goalDifference": -17
               },
               {
                 "position": 19,
@@ -71798,7 +71868,7 @@
           "count": 306,
           "first": "2026-08-28",
           "last": "2027-05-22",
-          "played": 123
+          "played": 124
         },
         "competition": {
           "id": 2002,
@@ -79961,11 +80031,11 @@
             },
             "id": 565897,
             "utcDate": "2026-12-20T14:30:00Z",
-            "status": "TIMED",
+            "status": "FINISHED",
             "matchday": 14,
             "stage": "REGULAR_SEASON",
             "group": null,
-            "lastUpdated": "2026-12-20T01:32:00Z",
+            "lastUpdated": "2026-12-20T16:31:48Z",
             "homeTeam": {
               "id": 17,
               "name": "SC Freiburg",
@@ -79981,21 +80051,28 @@
               "crest": "https://crests.football-data.org/10.png"
             },
             "score": {
-              "winner": null,
+              "winner": "HOME_TEAM",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 1
               },
               "halfTime": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
               }
             },
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 15824,
+                "name": "Sven Jablonski",
+                "type": "REFEREE",
+                "nationality": "Germany"
+              }
+            ]
           },
           {
             "area": {
@@ -80020,11 +80097,11 @@
             },
             "id": 565900,
             "utcDate": "2026-12-20T16:30:00Z",
-            "status": "TIMED",
+            "status": "IN_PLAY",
             "matchday": 14,
             "stage": "REGULAR_SEASON",
             "group": null,
-            "lastUpdated": "2026-12-20T01:32:00Z",
+            "lastUpdated": "2026-12-20T16:57:56Z",
             "homeTeam": {
               "id": 28,
               "name": "1. FC Union Berlin",
@@ -80040,11 +80117,11 @@
               "crest": "https://crests.football-data.org/2.png"
             },
             "score": {
-              "winner": null,
+              "winner": "AWAY_TEAM",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 2
               },
               "halfTime": {
                 "home": null,
@@ -80054,7 +80131,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 58466,
+                "name": "Florian Exner",
+                "type": "REFEREE",
+                "nationality": "Germany"
+              }
+            ]
           },
           {
             "area": {
@@ -80113,7 +80197,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 43922,
+                "name": "Benjamin Brand",
+                "type": "REFEREE",
+                "nationality": "Germany"
+              }
+            ]
           },
           {
             "area": {
@@ -90789,6 +90880,25 @@
               {
                 "position": 2,
                 "team": {
+                  "id": 17,
+                  "name": "SC Freiburg",
+                  "shortName": "Freiburg",
+                  "tla": "SCF",
+                  "crest": "https://crests.football-data.org/17.png"
+                },
+                "playedGames": 14,
+                "form": null,
+                "won": 9,
+                "draw": 3,
+                "lost": 2,
+                "points": 30,
+                "goalsFor": 30,
+                "goalsAgainst": 15,
+                "goalDifference": 15
+              },
+              {
+                "position": 3,
+                "team": {
                   "id": 4,
                   "name": "Borussia Dortmund",
                   "shortName": "Dortmund",
@@ -90806,7 +90916,7 @@
                 "goalDifference": 10
               },
               {
-                "position": 3,
+                "position": 4,
                 "team": {
                   "id": 5,
                   "name": "FC Bayern München",
@@ -90823,25 +90933,6 @@
                 "goalsFor": 34,
                 "goalsAgainst": 13,
                 "goalDifference": 21
-              },
-              {
-                "position": 4,
-                "team": {
-                  "id": 17,
-                  "name": "SC Freiburg",
-                  "shortName": "Freiburg",
-                  "tla": "SCF",
-                  "crest": "https://crests.football-data.org/17.png"
-                },
-                "playedGames": 13,
-                "form": null,
-                "won": 8,
-                "draw": 3,
-                "lost": 2,
-                "points": 27,
-                "goalsFor": 28,
-                "goalsAgainst": 14,
-                "goalDifference": 14
               },
               {
                 "position": 5,
@@ -90941,6 +91032,25 @@
               {
                 "position": 10,
                 "team": {
+                  "id": 2,
+                  "name": "TSG 1899 Hoffenheim",
+                  "shortName": "Hoffenheim",
+                  "tla": "TSG",
+                  "crest": "https://crests.football-data.org/2.png"
+                },
+                "playedGames": 14,
+                "form": null,
+                "won": 6,
+                "draw": 1,
+                "lost": 7,
+                "points": 19,
+                "goalsFor": 22,
+                "goalsAgainst": 24,
+                "goalDifference": -2
+              },
+              {
+                "position": 11,
+                "team": {
                   "id": 1,
                   "name": "1. FC Köln",
                   "shortName": "1. FC Köln",
@@ -90956,25 +91066,6 @@
                 "goalsFor": 22,
                 "goalsAgainst": 20,
                 "goalDifference": 2
-              },
-              {
-                "position": 11,
-                "team": {
-                  "id": 10,
-                  "name": "VfB Stuttgart",
-                  "shortName": "Stuttgart",
-                  "tla": "VFB",
-                  "crest": "https://crests.football-data.org/10.png"
-                },
-                "playedGames": 13,
-                "form": null,
-                "won": 5,
-                "draw": 2,
-                "lost": 6,
-                "points": 17,
-                "goalsFor": 21,
-                "goalsAgainst": 23,
-                "goalDifference": -2
               },
               {
                 "position": 12,
@@ -90998,6 +91089,25 @@
               {
                 "position": 13,
                 "team": {
+                  "id": 10,
+                  "name": "VfB Stuttgart",
+                  "shortName": "Stuttgart",
+                  "tla": "VFB",
+                  "crest": "https://crests.football-data.org/10.png"
+                },
+                "playedGames": 14,
+                "form": null,
+                "won": 5,
+                "draw": 2,
+                "lost": 7,
+                "points": 17,
+                "goalsFor": 22,
+                "goalsAgainst": 25,
+                "goalDifference": -3
+              },
+              {
+                "position": 14,
+                "team": {
                   "id": 7,
                   "name": "Hamburger SV",
                   "shortName": "HSV",
@@ -91013,25 +91123,6 @@
                 "goalsFor": 14,
                 "goalsAgainst": 29,
                 "goalDifference": -15
-              },
-              {
-                "position": 14,
-                "team": {
-                  "id": 2,
-                  "name": "TSG 1899 Hoffenheim",
-                  "shortName": "Hoffenheim",
-                  "tla": "TSG",
-                  "crest": "https://crests.football-data.org/2.png"
-                },
-                "playedGames": 13,
-                "form": null,
-                "won": 5,
-                "draw": 1,
-                "lost": 7,
-                "points": 16,
-                "goalsFor": 20,
-                "goalsAgainst": 24,
-                "goalDifference": -4
               },
               {
                 "position": 15,
@@ -91080,15 +91171,15 @@
                   "tla": "UNB",
                   "crest": "https://crests.football-data.org/28.png"
                 },
-                "playedGames": 13,
+                "playedGames": 14,
                 "form": null,
                 "won": 1,
                 "draw": 4,
-                "lost": 8,
+                "lost": 9,
                 "points": 7,
                 "goalsFor": 11,
-                "goalsAgainst": 32,
-                "goalDifference": -21
+                "goalsAgainst": 34,
+                "goalDifference": -23
               },
               {
                 "position": 18,
@@ -91160,7 +91251,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 851,
               "name": "Club Brugge KV",
@@ -91226,7 +91317,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 1899,
               "name": "PAE AEK",
@@ -91292,7 +91383,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 86,
               "name": "Real Madrid CF",
@@ -91358,7 +91449,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 503,
               "name": "FC Porto",
@@ -91424,7 +91515,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 4,
               "name": "Borussia Dortmund",
@@ -91490,7 +91581,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 521,
               "name": "Lille OSC",
@@ -91556,7 +91647,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 81,
               "name": "FC Barcelona",
@@ -91622,7 +91713,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 10,
               "name": "VfB Stuttgart",
@@ -91688,7 +91779,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 64,
               "name": "Liverpool FC",
@@ -91754,7 +91845,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 524,
               "name": "Paris Saint-Germain FC",
@@ -91820,7 +91911,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 113,
               "name": "SSC Napoli",
@@ -91886,7 +91977,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 498,
               "name": "Sporting Clube de Portugal",
@@ -91952,7 +92043,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 613,
               "name": "Fenerbahçe SK",
@@ -92018,7 +92109,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 674,
               "name": "PSV",
@@ -92084,7 +92175,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 5,
               "name": "FC Bayern München",
@@ -92150,7 +92241,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 66,
               "name": "Manchester United FC",
@@ -92216,7 +92307,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 7397,
               "name": "Como 1907",
@@ -92282,7 +92373,7 @@
             "matchday": 1,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 930,
               "name": "SK Slavia Praha",
@@ -92348,7 +92439,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 546,
               "name": "Racing Club de Lens",
@@ -92414,7 +92505,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 10233,
               "name": "Sabah FK",
@@ -92480,7 +92571,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 108,
               "name": "FC Internazionale Milano",
@@ -92546,7 +92637,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 610,
               "name": "Galatasaray SK",
@@ -92612,7 +92703,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 78,
               "name": "Club Atlético de Madrid",
@@ -92678,7 +92769,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 57,
               "name": "Arsenal FC",
@@ -92744,7 +92835,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 5720,
               "name": "Viking FK",
@@ -92810,7 +92901,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 721,
               "name": "RB Leipzig",
@@ -92876,7 +92967,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 94,
               "name": "Villarreal CF",
@@ -92942,7 +93033,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 2016,
               "name": "LASK Linz",
@@ -93008,7 +93099,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 675,
               "name": "Feyenoord Rotterdam",
@@ -93074,7 +93165,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 100,
               "name": "AS Roma",
@@ -93140,7 +93231,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 65,
               "name": "Manchester City FC",
@@ -93206,7 +93297,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 5721,
               "name": "FK Bodø/Glimt",
@@ -93272,7 +93363,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 58,
               "name": "Aston Villa FC",
@@ -93338,7 +93429,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 90,
               "name": "Real Betis Balompié",
@@ -93404,7 +93495,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 1887,
               "name": "FK Shakhtar Donetsk",
@@ -93470,7 +93561,7 @@
             "matchday": 2,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 7509,
               "name": "ŠK Slovan Bratislava",
@@ -93536,7 +93627,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 10233,
               "name": "Sabah FK",
@@ -93602,7 +93693,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 613,
               "name": "Fenerbahçe SK",
@@ -93668,7 +93759,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 65,
               "name": "Manchester City FC",
@@ -93734,7 +93825,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 10,
               "name": "VfB Stuttgart",
@@ -93800,7 +93891,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 64,
               "name": "Liverpool FC",
@@ -93866,7 +93957,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 100,
               "name": "AS Roma",
@@ -93932,7 +94023,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 503,
               "name": "FC Porto",
@@ -93998,7 +94089,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 113,
               "name": "SSC Napoli",
@@ -94064,7 +94155,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 524,
               "name": "Paris Saint-Germain FC",
@@ -94130,7 +94221,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 7397,
               "name": "Como 1907",
@@ -94196,7 +94287,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 521,
               "name": "Lille OSC",
@@ -94262,7 +94353,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 86,
               "name": "Real Madrid CF",
@@ -94328,7 +94419,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 108,
               "name": "FC Internazionale Milano",
@@ -94394,7 +94485,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 5,
               "name": "FC Bayern München",
@@ -94460,7 +94551,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 851,
               "name": "Club Brugge KV",
@@ -94526,7 +94617,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 58,
               "name": "Aston Villa FC",
@@ -94592,7 +94683,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 498,
               "name": "Sporting Clube de Portugal",
@@ -94658,7 +94749,7 @@
             "matchday": 3,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 90,
               "name": "Real Betis Balompié",
@@ -94724,7 +94815,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 1887,
               "name": "FK Shakhtar Donetsk",
@@ -94790,7 +94881,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 610,
               "name": "Galatasaray SK",
@@ -94856,7 +94947,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 675,
               "name": "Feyenoord Rotterdam",
@@ -94922,7 +95013,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 81,
               "name": "FC Barcelona",
@@ -94988,7 +95079,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 78,
               "name": "Club Atlético de Madrid",
@@ -95054,7 +95145,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 94,
               "name": "Villarreal CF",
@@ -95120,7 +95211,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 66,
               "name": "Manchester United FC",
@@ -95186,7 +95277,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 5721,
               "name": "FK Bodø/Glimt",
@@ -95252,7 +95343,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 2016,
               "name": "LASK Linz",
@@ -95318,7 +95409,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 1899,
               "name": "PAE AEK",
@@ -95384,7 +95475,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 613,
               "name": "Fenerbahçe SK",
@@ -95450,7 +95541,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 721,
               "name": "RB Leipzig",
@@ -95516,7 +95607,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 930,
               "name": "SK Slavia Praha",
@@ -95582,7 +95673,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 674,
               "name": "PSV",
@@ -95648,7 +95739,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 4,
               "name": "Borussia Dortmund",
@@ -95714,7 +95805,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 503,
               "name": "FC Porto",
@@ -95780,7 +95871,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 546,
               "name": "Racing Club de Lens",
@@ -95846,7 +95937,7 @@
             "matchday": 4,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 5720,
               "name": "Viking FK",
@@ -95912,7 +96003,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 610,
               "name": "Galatasaray SK",
@@ -95978,7 +96069,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 5721,
               "name": "FK Bodø/Glimt",
@@ -96044,7 +96135,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 86,
               "name": "Real Madrid CF",
@@ -96110,7 +96201,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 65,
               "name": "Manchester City FC",
@@ -96176,7 +96267,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 57,
               "name": "Arsenal FC",
@@ -96242,7 +96333,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 675,
               "name": "Feyenoord Rotterdam",
@@ -96308,7 +96399,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 7509,
               "name": "ŠK Slovan Bratislava",
@@ -96374,7 +96465,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 721,
               "name": "RB Leipzig",
@@ -96440,7 +96531,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 7397,
               "name": "Como 1907",
@@ -96506,7 +96597,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 10233,
               "name": "Sabah FK",
@@ -96572,7 +96663,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 930,
               "name": "SK Slavia Praha",
@@ -96638,7 +96729,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 108,
               "name": "FC Internazionale Milano",
@@ -96704,7 +96795,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 78,
               "name": "Club Atlético de Madrid",
@@ -96770,7 +96861,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 524,
               "name": "Paris Saint-Germain FC",
@@ -96836,7 +96927,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 851,
               "name": "Club Brugge KV",
@@ -96902,7 +96993,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 521,
               "name": "Lille OSC",
@@ -96968,7 +97059,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 498,
               "name": "Sporting Clube de Portugal",
@@ -97034,7 +97125,7 @@
             "matchday": 5,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 1887,
               "name": "FK Shakhtar Donetsk",
@@ -97100,7 +97191,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 94,
               "name": "Villarreal CF",
@@ -97166,7 +97257,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 5720,
               "name": "Viking FK",
@@ -97232,7 +97323,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 81,
               "name": "FC Barcelona",
@@ -97298,7 +97389,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 58,
               "name": "Aston Villa FC",
@@ -97364,7 +97455,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 5,
               "name": "FC Bayern München",
@@ -97430,7 +97521,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 113,
               "name": "SSC Napoli",
@@ -97496,7 +97587,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 100,
               "name": "AS Roma",
@@ -97562,7 +97653,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 66,
               "name": "Manchester United FC",
@@ -97628,7 +97719,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 1899,
               "name": "PAE AEK",
@@ -97694,7 +97785,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 90,
               "name": "Real Betis Balompié",
@@ -97760,7 +97851,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 7509,
               "name": "ŠK Slovan Bratislava",
@@ -97826,7 +97917,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 57,
               "name": "Arsenal FC",
@@ -97892,7 +97983,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 4,
               "name": "Borussia Dortmund",
@@ -97958,7 +98049,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 674,
               "name": "PSV",
@@ -98024,7 +98115,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 64,
               "name": "Liverpool FC",
@@ -98090,7 +98181,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 546,
               "name": "Racing Club de Lens",
@@ -98156,7 +98247,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 2016,
               "name": "LASK Linz",
@@ -98222,7 +98313,7 @@
             "matchday": 6,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 10,
               "name": "VfB Stuttgart",
@@ -98288,7 +98379,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 5721,
               "name": "FK Bodø/Glimt",
@@ -98347,7 +98438,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 610,
               "name": "Galatasaray SK",
@@ -98406,7 +98497,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 86,
               "name": "Real Madrid CF",
@@ -98465,7 +98556,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 108,
               "name": "FC Internazionale Milano",
@@ -98524,7 +98615,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 10,
               "name": "VfB Stuttgart",
@@ -98583,7 +98674,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 58,
               "name": "Aston Villa FC",
@@ -98642,7 +98733,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 1899,
               "name": "PAE AEK",
@@ -98701,7 +98792,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 503,
               "name": "FC Porto",
@@ -98760,7 +98851,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 521,
               "name": "Lille OSC",
@@ -98819,7 +98910,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 613,
               "name": "Fenerbahçe SK",
@@ -98878,7 +98969,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 10233,
               "name": "Sabah FK",
@@ -98937,7 +99028,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 546,
               "name": "Racing Club de Lens",
@@ -98996,7 +99087,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 498,
               "name": "Sporting Clube de Portugal",
@@ -99055,7 +99146,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 7397,
               "name": "Como 1907",
@@ -99114,7 +99205,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 90,
               "name": "Real Betis Balompié",
@@ -99173,7 +99264,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 66,
               "name": "Manchester United FC",
@@ -99232,7 +99323,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 5720,
               "name": "Viking FK",
@@ -99291,7 +99382,7 @@
             "matchday": 7,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 721,
               "name": "RB Leipzig",
@@ -99350,7 +99441,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 1887,
               "name": "FK Shakhtar Donetsk",
@@ -99409,7 +99500,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 65,
               "name": "Manchester City FC",
@@ -99468,7 +99559,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 7509,
               "name": "ŠK Slovan Bratislava",
@@ -99527,7 +99618,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 81,
               "name": "FC Barcelona",
@@ -99586,7 +99677,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 78,
               "name": "Club Atlético de Madrid",
@@ -99645,7 +99736,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 524,
               "name": "Paris Saint-Germain FC",
@@ -99704,7 +99795,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 64,
               "name": "Liverpool FC",
@@ -99763,7 +99854,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 57,
               "name": "Arsenal FC",
@@ -99822,7 +99913,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 5,
               "name": "FC Bayern München",
@@ -99881,7 +99972,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 851,
               "name": "Club Brugge KV",
@@ -99940,7 +100031,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 4,
               "name": "Borussia Dortmund",
@@ -99999,7 +100090,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 930,
               "name": "SK Slavia Praha",
@@ -100058,7 +100149,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 100,
               "name": "AS Roma",
@@ -100117,7 +100208,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 2016,
               "name": "LASK Linz",
@@ -100176,7 +100267,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 94,
               "name": "Villarreal CF",
@@ -100235,7 +100326,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 674,
               "name": "PSV",
@@ -100294,7 +100385,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 675,
               "name": "Feyenoord Rotterdam",
@@ -100353,7 +100444,7 @@
             "matchday": 8,
             "stage": "LEAGUE_STAGE",
             "group": null,
-            "lastUpdated": "2026-12-19T00:20:31Z",
+            "lastUpdated": "2026-12-20T00:20:29Z",
             "homeTeam": {
               "id": 113,
               "name": "SSC Napoli",
