@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T13:27:19.942Z",
+  "actualizado": "2026-12-24T22:34:51.601Z",
   "competiciones": {
     "LaLiga": {
       "partidos": {
@@ -34350,7 +34350,7 @@
             "matchday": 16,
             "stage": "REGULAR_SEASON",
             "group": null,
-            "lastUpdated": "2026-12-24T00:20:28Z",
+            "lastUpdated": "2026-12-24T14:25:13Z",
             "homeTeam": {
               "id": 71,
               "name": "Sunderland AFC",
