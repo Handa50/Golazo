@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T05:18:32.819Z",
+  "actualizado": "2026-12-24T13:27:19.942Z",
   "competiciones": {
     "LaLiga": {
       "partidos": {
@@ -47524,7 +47524,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
