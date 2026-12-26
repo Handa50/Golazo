@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T04:59:26.394Z",
+  "actualizado": "2026-12-26T12:36:50.307Z",
   "competiciones": {
     "LaLiga": {
       "partidos": {
@@ -34544,11 +34544,11 @@
             },
             "id": 560702,
             "utcDate": "2026-12-26T12:30:00Z",
-            "status": "TIMED",
+            "status": "IN_PLAY",
             "matchday": 17,
             "stage": "REGULAR_SEASON",
             "group": null,
-            "lastUpdated": "2026-12-26T00:20:28Z",
+            "lastUpdated": "2026-12-26T12:35:32Z",
             "homeTeam": {
               "id": 58,
               "name": "Aston Villa FC",
@@ -34564,11 +34564,11 @@
               "crest": "https://crests.football-data.org/341.png"
             },
             "score": {
-              "winner": null,
+              "winner": "DRAW",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 0
               },
               "halfTime": {
                 "home": null,
@@ -34578,7 +34578,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 11446,
+                "name": "Robert Jones",
+                "type": "REFEREE",
+                "nationality": "England"
+              }
+            ]
           },
           {
             "area": {
@@ -47618,18 +47625,37 @@
                   "tla": "LEE",
                   "crest": "https://crests.football-data.org/341.png"
                 },
-                "playedGames": 16,
+                "playedGames": 17,
                 "form": null,
                 "won": 7,
-                "draw": 6,
+                "draw": 7,
                 "lost": 3,
-                "points": 27,
+                "points": 28,
                 "goalsFor": 22,
                 "goalsAgainst": 12,
                 "goalDifference": 10
               },
               {
                 "position": 6,
+                "team": {
+                  "id": 58,
+                  "name": "Aston Villa FC",
+                  "shortName": "Aston Villa",
+                  "tla": "AVL",
+                  "crest": "https://crests.football-data.org/58.png"
+                },
+                "playedGames": 17,
+                "form": null,
+                "won": 6,
+                "draw": 8,
+                "lost": 3,
+                "points": 26,
+                "goalsFor": 29,
+                "goalsAgainst": 23,
+                "goalDifference": 6
+              },
+              {
+                "position": 7,
                 "team": {
                   "id": 402,
                   "name": "Brentford FC",
@@ -47646,25 +47672,6 @@
                 "goalsFor": 29,
                 "goalsAgainst": 17,
                 "goalDifference": 12
-              },
-              {
-                "position": 7,
-                "team": {
-                  "id": 58,
-                  "name": "Aston Villa FC",
-                  "shortName": "Aston Villa",
-                  "tla": "AVL",
-                  "crest": "https://crests.football-data.org/58.png"
-                },
-                "playedGames": 16,
-                "form": null,
-                "won": 6,
-                "draw": 7,
-                "lost": 3,
-                "points": 25,
-                "goalsFor": 29,
-                "goalsAgainst": 23,
-                "goalDifference": 6
               },
               {
                 "position": 8,
