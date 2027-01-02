@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T05:16:41.494Z",
+  "actualizado": "2027-01-02T13:13:38.632Z",
   "competiciones": {
     "LaLiga": {
       "partidos": {
@@ -11276,11 +11276,11 @@
             },
             "id": 564807,
             "utcDate": "2027-01-02T13:00:00Z",
-            "status": "TIMED",
+            "status": "IN_PLAY",
             "matchday": 18,
             "stage": "REGULAR_SEASON",
             "group": null,
-            "lastUpdated": "2027-01-02T00:20:29Z",
+            "lastUpdated": "2027-01-02T13:13:20Z",
             "homeTeam": {
               "id": 87,
               "name": "Rayo Vallecano de Madrid",
@@ -11296,11 +11296,11 @@
               "crest": "https://crests.football-data.org/78.png"
             },
             "score": {
-              "winner": null,
+              "winner": "DRAW",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 0
               },
               "halfTime": {
                 "home": null,
@@ -11310,7 +11310,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 265471,
+                "name": "Carlos Muñiz Muñoz",
+                "type": "REFEREE",
+                "nationality": "Spain"
+              }
+            ]
           },
           {
             "area": {
@@ -23604,12 +23611,12 @@
                   "tla": "ATL",
                   "crest": "https://crests.football-data.org/78.png"
                 },
-                "playedGames": 18,
+                "playedGames": 19,
                 "form": null,
                 "won": 12,
-                "draw": 2,
+                "draw": 3,
                 "lost": 4,
-                "points": 38,
+                "points": 39,
                 "goalsFor": 39,
                 "goalsAgainst": 22,
                 "goalDifference": 17
@@ -23731,6 +23738,25 @@
               {
                 "position": 10,
                 "team": {
+                  "id": 87,
+                  "name": "Rayo Vallecano de Madrid",
+                  "shortName": "Rayo Vallecano",
+                  "tla": "RAY",
+                  "crest": "https://crests.football-data.org/87.png"
+                },
+                "playedGames": 18,
+                "form": null,
+                "won": 6,
+                "draw": 4,
+                "lost": 8,
+                "points": 22,
+                "goalsFor": 21,
+                "goalsAgainst": 32,
+                "goalDifference": -11
+              },
+              {
+                "position": 11,
+                "team": {
                   "id": 80,
                   "name": "RCD Espanyol de Barcelona",
                   "shortName": "Espanyol",
@@ -23746,25 +23772,6 @@
                 "goalsFor": 19,
                 "goalsAgainst": 17,
                 "goalDifference": 2
-              },
-              {
-                "position": 11,
-                "team": {
-                  "id": 87,
-                  "name": "Rayo Vallecano de Madrid",
-                  "shortName": "Rayo Vallecano",
-                  "tla": "RAY",
-                  "crest": "https://crests.football-data.org/87.png"
-                },
-                "playedGames": 17,
-                "form": null,
-                "won": 6,
-                "draw": 3,
-                "lost": 8,
-                "points": 21,
-                "goalsFor": 21,
-                "goalsAgainst": 32,
-                "goalDifference": -11
               },
               {
                 "position": 12,
@@ -35930,11 +35937,11 @@
             },
             "id": 560730,
             "utcDate": "2027-01-02T12:30:00Z",
-            "status": "TIMED",
+            "status": "IN_PLAY",
             "matchday": 19,
             "stage": "REGULAR_SEASON",
             "group": null,
-            "lastUpdated": "2027-01-02T00:20:29Z",
+            "lastUpdated": "2027-01-02T13:12:48Z",
             "homeTeam": {
               "id": 397,
               "name": "Brighton & Hove Albion FC",
@@ -35950,11 +35957,11 @@
               "crest": "https://crests.football-data.org/66.png"
             },
             "score": {
-              "winner": null,
+              "winner": "HOME_TEAM",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
               },
               "halfTime": {
                 "home": null,
@@ -35964,7 +35971,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 11520,
+                "name": "Paul Tierney",
+                "type": "REFEREE",
+                "nationality": "England"
+              }
+            ]
           },
           {
             "area": {
@@ -36023,7 +36037,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 81840,
+                "name": "Lewis Smith",
+                "type": "REFEREE",
+                "nationality": "England"
+              }
+            ]
           },
           {
             "area": {
@@ -36082,7 +36103,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 11446,
+                "name": "Robert Jones",
+                "type": "REFEREE",
+                "nationality": "England"
+              }
+            ]
           },
           {
             "area": {
@@ -36141,7 +36169,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 213813,
+                "name": "Sam Barrott",
+                "type": "REFEREE",
+                "nationality": "England"
+              }
+            ]
           },
           {
             "area": {
@@ -36200,7 +36235,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 11378,
+                "name": "Tony Harrington",
+                "type": "REFEREE",
+                "nationality": "England"
+              }
+            ]
           },
           {
             "area": {
@@ -36259,7 +36301,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 23568,
+                "name": "Jarred Gillett",
+                "type": "REFEREE",
+                "nationality": "Australia"
+              }
+            ]
           },
           {
             "area": {
@@ -47702,6 +47751,25 @@
               {
                 "position": 2,
                 "team": {
+                  "id": 397,
+                  "name": "Brighton & Hove Albion FC",
+                  "shortName": "Brighton Hove",
+                  "tla": "BHA",
+                  "crest": "https://crests.football-data.org/397.png"
+                },
+                "playedGames": 19,
+                "form": null,
+                "won": 11,
+                "draw": 4,
+                "lost": 4,
+                "points": 37,
+                "goalsFor": 38,
+                "goalsAgainst": 12,
+                "goalDifference": 26
+              },
+              {
+                "position": 3,
+                "team": {
                   "id": 65,
                   "name": "Manchester City FC",
                   "shortName": "Man City",
@@ -47717,25 +47785,6 @@
                 "goalsFor": 34,
                 "goalsAgainst": 22,
                 "goalDifference": 12
-              },
-              {
-                "position": 3,
-                "team": {
-                  "id": 397,
-                  "name": "Brighton & Hove Albion FC",
-                  "shortName": "Brighton Hove",
-                  "tla": "BHA",
-                  "crest": "https://crests.football-data.org/397.png"
-                },
-                "playedGames": 18,
-                "form": null,
-                "won": 10,
-                "draw": 4,
-                "lost": 4,
-                "points": 34,
-                "goalsFor": 37,
-                "goalsAgainst": 12,
-                "goalDifference": 25
               },
               {
                 "position": 4,
@@ -47955,15 +48004,15 @@
                   "tla": "MUN",
                   "crest": "https://crests.football-data.org/66.png"
                 },
-                "playedGames": 18,
+                "playedGames": 19,
                 "form": null,
                 "won": 4,
                 "draw": 5,
-                "lost": 9,
+                "lost": 10,
                 "points": 17,
                 "goalsFor": 25,
-                "goalsAgainst": 35,
-                "goalDifference": -10
+                "goalsAgainst": 36,
+                "goalDifference": -11
               },
               {
                 "position": 16,
@@ -58660,11 +58709,11 @@
             },
             "id": 558473,
             "utcDate": "2027-01-02T11:30:00Z",
-            "status": "TIMED",
+            "status": "IN_PLAY",
             "matchday": 17,
             "stage": "REGULAR_SEASON",
             "group": null,
-            "lastUpdated": "2027-01-02T00:20:29Z",
+            "lastUpdated": "2027-01-02T13:12:48Z",
             "homeTeam": {
               "id": 104,
               "name": "Cagliari Calcio",
@@ -58680,21 +58729,28 @@
               "crest": "https://crests.football-data.org/107.png"
             },
             "score": {
-              "winner": null,
+              "winner": "HOME_TEAM",
               "duration": "REGULAR",
               "fullTime": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 1
               },
               "halfTime": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
               }
             },
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 159361,
+                "name": "Valerio Crezzini",
+                "type": "REFEREE",
+                "nationality": "Italy"
+              }
+            ]
           },
           {
             "area": {
@@ -58753,7 +58809,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 283434,
+                "name": "Claudio Allegretta",
+                "type": "REFEREE",
+                "nationality": "Italy"
+              }
+            ]
           },
           {
             "area": {
@@ -58812,7 +58875,14 @@
             "odds": {
               "msg": "Activate Odds-Package in User-Panel to retrieve odds."
             },
-            "referees": []
+            "referees": [
+              {
+                "id": 11002,
+                "name": "Luca Pairetto",
+                "type": "REFEREE",
+                "nationality": "Italy"
+              }
+            ]
           },
           {
             "area": {
@@ -71842,6 +71912,25 @@
               {
                 "position": 11,
                 "team": {
+                  "id": 104,
+                  "name": "Cagliari Calcio",
+                  "shortName": "Cagliari",
+                  "tla": "CAG",
+                  "crest": "https://crests.football-data.org/104.png"
+                },
+                "playedGames": 17,
+                "form": null,
+                "won": 6,
+                "draw": 2,
+                "lost": 9,
+                "points": 20,
+                "goalsFor": 13,
+                "goalsAgainst": 23,
+                "goalDifference": -10
+              },
+              {
+                "position": 12,
+                "team": {
                   "id": 586,
                   "name": "Torino FC",
                   "shortName": "Torino",
@@ -71859,7 +71948,7 @@
                 "goalDifference": -3
               },
               {
-                "position": 12,
+                "position": 13,
                 "team": {
                   "id": 5911,
                   "name": "AC Monza",
@@ -71878,25 +71967,6 @@
                 "goalDifference": -5
               },
               {
-                "position": 13,
-                "team": {
-                  "id": 104,
-                  "name": "Cagliari Calcio",
-                  "shortName": "Cagliari",
-                  "tla": "CAG",
-                  "crest": "https://crests.football-data.org/104.png"
-                },
-                "playedGames": 16,
-                "form": null,
-                "won": 5,
-                "draw": 2,
-                "lost": 9,
-                "points": 17,
-                "goalsFor": 11,
-                "goalsAgainst": 22,
-                "goalDifference": -11
-              },
-              {
                 "position": 14,
                 "team": {
                   "id": 107,
@@ -71905,15 +71975,15 @@
                   "tla": "GEN",
                   "crest": "https://crests.football-data.org/107.png"
                 },
-                "playedGames": 16,
+                "playedGames": 17,
                 "form": null,
                 "won": 5,
                 "draw": 2,
-                "lost": 9,
+                "lost": 10,
                 "points": 17,
-                "goalsFor": 15,
-                "goalsAgainst": 27,
-                "goalDifference": -12
+                "goalsFor": 16,
+                "goalsAgainst": 29,
+                "goalDifference": -13
               },
               {
                 "position": 15,
